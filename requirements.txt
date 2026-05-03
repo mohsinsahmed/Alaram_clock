@@ -1,0 +1,2 @@
+# Python 3.10 or higher is required.
+# This project uses only the Python standard library.
