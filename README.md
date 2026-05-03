@@ -10,7 +10,23 @@ From the `alarm_clock` folder, run:
 python main.py
 ```
 
+On Windows, you can also double-click:
+
+- `run_alarm_clock.bat` - starts the real interactive alarm clock.
+- `run_demo.bat` - runs a quick scripted demo without changing `alarms.json`.
+- `run_tests.bat` - runs the unit tests.
+
 No third-party packages are required.
+
+## Demo
+
+To see the project work without using the interactive menu, run:
+
+```bash
+python demo.py
+```
+
+The demo creates its own `demo_alarms.json` file, adds alarms, disables and enables one, edits one, deletes one, triggers a current-time alarm, and snoozes it by 5 minutes.
 
 ## Menu Options
 
